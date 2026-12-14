@@ -35,11 +35,11 @@ Vendy 的目标是**被动收入里的「成交」环节**。她不接时薪、�
 
 ## 🧠 核心能力
 
-> 🔎 **热点选品（`/hot-trend`）已迁至 Scout** —— [ProductStrategistAgent](https://github.com/xhqing/ProductStrategistAgent)。Vendy 是团队里的**成交 / 销售智能体**：给她一个产品，她把它变成钱。
+> 🔎 **热点选品（`/hot-trend`）已迁至 Scout** —— [ProductStrategistAgent](https://github.com/carboncmdr/ProductStrategistAgent)。Vendy 是团队里的**成交 / 销售智能体**：给她一个产品，她把它变成钱。
 
 ### 自动售卖引擎 · `/vend`（成交循环）
 
-Vendy 的「手脚」。读取 `docs/config.json` 的目标后，跑**成交循环**：上架 → 定价 → 履约 → 收款 → 检查指标 → 调整策略。生产成品是 **Wright**（[ProductProducerAgent](https://github.com/xhqing/ProductProducerAgent)）的活，引流是 **Buzz**（[GrowthMarketerAgent](https://github.com/xhqing/GrowthMarketerAgent)）的活。**除非遇到 3 种特殊情况，否则不停下来汇报或询问**，一直跑到达成目标。
+Vendy 的「手脚」。读取 `docs/config.json` 的目标后，跑**成交循环**：上架 → 定价 → 履约 → 收款 → 检查指标 → 调整策略。生产成品是 **Wright**（[ProductProducerAgent](https://github.com/carboncmdr/ProductProducerAgent)）的活，引流是 **Buzz**（[GrowthMarketerAgent](https://github.com/carboncmdr/GrowthMarketerAgent)）的活。**除非遇到 3 种特殊情况，否则不停下来汇报或询问**，一直跑到达成目标。
 
 - 触发：`/vend`、`帮我搞钱`、`帮我赚钱`、`卖货赚钱`……
 - 上架收款：Payloadz → PayPal（海外）；小红书（国内）
@@ -119,7 +119,7 @@ DigiVendAgent/
 ## 🚀 快速开始
 
 1. 本地创建 `docs/config.json`，填好目标金额、预算、平台账号（不提交）。
-2.（可选）从 **Scout** —— [ProductStrategistAgent](https://github.com/xhqing/ProductStrategistAgent) —— 拿到一个经过验证的产品机会，或自行准备好产品。
+2.（可选）从 **Scout** —— [ProductStrategistAgent](https://github.com/carboncmdr/ProductStrategistAgent) —— 拿到一个经过验证的产品机会，或自行准备好产品。
 3. 让 Vendy 开始成交循环：
    ```
    /vend
@@ -152,10 +152,10 @@ DigiVendAgent/
 
 MIT，详见 [LICENSE.md](LICENSE.md)。
 
-Copyright (c) 2026 xhqing and contributors.
+Copyright (c) 2026 carboncmdr and contributors.
 
 ## 🏷️ 署名
 
-使用、二次开发本项目时，请署名 **DigiVendAgent (Vendy)** 并引用项目地址：`https://github.com/xhqing/DigiVendAgent`。
+使用、二次开发本项目时，请署名 **DigiVendAgent (Vendy)** 并引用项目地址：`https://github.com/carboncmdr/DigiVendAgent`。
 
 *Vendy 会一直跑，直到把钱赚到手。*
