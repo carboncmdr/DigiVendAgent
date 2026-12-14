@@ -34,11 +34,11 @@ Vendy's objective is the **sales side of passive income**. She doesn't take hour
 
 ## 🧠 Core Capabilities
 
-> 🔎 **Trend research (`/hot-trend`) now lives in Scout** — [ProductStrategistAgent](https://github.com/xhqing/ProductStrategistAgent). Vendy is the **conversion / sales** agent: give her a product and she turns it into money.
+> 🔎 **Trend research (`/hot-trend`) now lives in Scout** — [ProductStrategistAgent](https://github.com/carboncmdr/ProductStrategistAgent). Vendy is the **conversion / sales** agent: give her a product and she turns it into money.
 
 ### Vending Engine · `/vend` (the sales loop)
 
-Vendy's "hands". Reads the target from `docs/config.json` and runs the **sales loop**: list → price → fulfill → collect → check metrics → adjust. Producing the product is **Wright**'s job ([ProductProducerAgent](https://github.com/xhqing/ProductProducerAgent)); driving traffic is **Buzz**'s ([GrowthMarketerAgent](https://github.com/xhqing/GrowthMarketerAgent)). **She only stops for three special cases**; otherwise she runs autonomously until the target is met.
+Vendy's "hands". Reads the target from `docs/config.json` and runs the **sales loop**: list → price → fulfill → collect → check metrics → adjust. Producing the product is **Wright**'s job ([ProductProducerAgent](https://github.com/carboncmdr/ProductProducerAgent)); driving traffic is **Buzz**'s ([GrowthMarketerAgent](https://github.com/carboncmdr/GrowthMarketerAgent)). **She only stops for three special cases**; otherwise she runs autonomously until the target is met.
 
 - Trigger: `/vend`
 - Listing & payment: Payloadz → PayPal (overseas); Xiaohongshu (China)
@@ -118,7 +118,7 @@ Runtime data is centralized under `docs/`. Core config: `docs/config.json`.
 ## 🚀 Quick Start
 
 1. Create `docs/config.json` locally with your target, budget, and platform accounts (never committed).
-2. (Optional) Get a validated product opportunity from **Scout** — [ProductStrategistAgent](https://github.com/xhqing/ProductStrategistAgent) — or supply your own product.
+2. (Optional) Get a validated product opportunity from **Scout** — [ProductStrategistAgent](https://github.com/carboncmdr/ProductStrategistAgent) — or supply your own product.
 3. Start the sales loop:
    ```
    /vend
@@ -151,8 +151,8 @@ Runtime data is centralized under `docs/`. Core config: `docs/config.json`.
 
 MIT — see [LICENSE.md](LICENSE.md).
 
-Copyright (c) 2026 xhqing and contributors.
+Copyright (c) 2026 carboncmdr and contributors.
 
-If you use, fork, or build on this project, please credit **DigiVendAgent (Vendy)** and link back to the project repository: `https://github.com/xhqing/DigiVendAgent`.
+If you use, fork, or build on this project, please credit **DigiVendAgent (Vendy)** and link back to the project repository: `https://github.com/carboncmdr/DigiVendAgent`.
 
 *Vendy keeps running until the money is made.*

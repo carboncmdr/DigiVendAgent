@@ -9,11 +9,11 @@ description: "The sales / conversion agent of the team. Takes a finished digital
 
 Vendy 是五智能体流水线里的**成交 / 销售智能体**（第 ④ 步）。本 SKILL 只负责「卖」：
 
-- 研判（选什么卖）→ **Scout**（[ProductStrategistAgent](https://github.com/xhqing/ProductStrategistAgent)）
-- 生产（把产品做出来）→ **Wright**（[ProductProducerAgent](https://github.com/xhqing/ProductProducerAgent)）
-- 引流（把人引来）→ **Buzz**（[GrowthMarketerAgent](https://github.com/xhqing/GrowthMarketerAgent)）
+- 研判（选什么卖）→ **Scout**（[ProductStrategistAgent](https://github.com/carboncmdr/ProductStrategistAgent)）
+- 生产（把产品做出来）→ **Wright**（[ProductProducerAgent](https://github.com/carboncmdr/ProductProducerAgent)）
+- 引流（把人引来）→ **Buzz**（[GrowthMarketerAgent](https://github.com/carboncmdr/GrowthMarketerAgent)）
 - **成交（上架 / 定价 / 履约 / 收款 / 售后 / 提现）→ Vendy（本 SKILL）**
-- 复盘（归因 + 打法库）→ **Echo**（[DataAnalystAgent](https://github.com/xhqing/DataAnalystAgent)）
+- 复盘（归因 + 打法库）→ **Echo**（[DataAnalystAgent](https://github.com/carboncmdr/DataAnalystAgent)）
 
 **输入**：一个已由 Wright 生产好的成品数字产品（或 `assets.product_dir` 里的存货）。**输出**：钱（提现到达标）。**不要自己去生产产品、不要自己去大规模引流**——那是 Wright 和 Buzz 的职责；本 SKILL 专注把给定的产品卖出去。
 
